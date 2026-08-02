@@ -1,0 +1,25 @@
+{
+  "name": "@NguyenAn-25/shared-types",
+  "version": "1.2.0",
+  "description": "Shared TypeScript types for NestJS and FE",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "publish:pkg": "pnpm publish --no-git-checks"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NguyenAn-25/NestSkeleton.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
