@@ -2,4 +2,5 @@ packages:
   - 'app'
   - 'package'
 allowBuilds:
+  '@scarf/scarf': false
   '@swc/core': true

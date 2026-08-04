@@ -1,4 +1,4 @@
-export interface IUser {
+export interface Iser {
   id: string;
   email: string;
   fullName: string;
@@ -11,5 +11,12 @@ export interface ApiResponse<T> {
   data: T;
   message?: string;
 }
+// export type UserResponse = ApiResponse<IUser>;
 
-export type UserResponse = ApiResponse<IUser>;
+///////////
+
+import { User } from "./types/ExampleType";
+import {userSchema} from "@/schemas/ExampleSchema"
+export {type User, userSchema}
+
+
