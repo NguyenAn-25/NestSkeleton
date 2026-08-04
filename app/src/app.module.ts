@@ -2,7 +2,7 @@ import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { ConfigModule } from '@nestjs/config';
-import { UsersModule } from './modules/example/example.module';
+import { UsersModule } from './modules/example_module/example/example.module';
 
 @Module({
   imports: [
@@ -10,6 +10,7 @@ import { UsersModule } from './modules/example/example.module';
       isGlobal: true,
       envFilePath: '.env',
     }),
+
     UsersModule
   ],
   controllers: [AppController],
