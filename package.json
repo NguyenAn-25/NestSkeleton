@@ -6,7 +6,7 @@
     "lint": "eslint \"{app,package}/*/{src,app,libs,test}/**/*.ts\" --fix",
     "format": "prettier --write \"{app,package}/*/src/**/*.ts\" \"{app,package}/*/test/**/*.ts\"",
     "add:root": "pnpm add -w",
-    "add": "pnpm --filter",
+    "add:to": "pnpm --filter",
     "------------------ Shared Types ------------------": "",
     "build:types": "pnpm --dir package build",
     "publish:types": "pnpm --dir package publish:pkg",
