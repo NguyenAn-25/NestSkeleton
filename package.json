@@ -25,7 +25,9 @@
     "db:migrate:gen": "pnpm --dir app typeorm migration:generate",
     "db:migrate:create": "pnpm --dir app typeorm migration:create",
     "db:migrate:run": "pnpm --dir app typeorm migration:run",
-    "db:migrate:revert": "pnpm --dir app typeorm migration:revert"
+    "db:migrate:revert": "pnpm --dir app typeorm migration:revert",
+    "------------------ Run Seeder ------------------": "",
+    "db:seed": "pnpm --dir app seed"
   },
   "devDependencies": {
     "typescript": "^5.7.3",
