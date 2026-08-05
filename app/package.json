@@ -16,11 +16,11 @@
     "test:cov": "jest --coverage",
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
     "test:e2e": "jest --config ./test/jest-e2e.json",
-    "typeorm": "cross-env TS_NODE_COMPILER_OPTIONS={\\\"module\\\":\\\"CommonJS\\\",\\\"experimentalDecorators\\\":true,\\\"emitDecoratorMetadata\\\":true} ts-node ./node_modules/typeorm/cli.js -d ./src/core/config/data_source.ts",
-    "migration:generate": "pnpm typeorm migration:generate ./src/database/migrations/",
-    "migration:create": "ts-node ./node_modules/typeorm/cli.js migration:create ./src/database/migrations/",
+    "typeorm": "cross-env ts-node --project ./tsconfig.json ./node_modules/typeorm/cli.js -d ./src/core/config/data_source.ts",
+    "migration:generate": "pnpm typeorm migration:generate",
     "migration:run": "pnpm typeorm migration:run",
-    "migration:revert": "pnpm typeorm migration:revert"
+    "migration:revert": "pnpm typeorm migration:revert",
+    "seed": "ts-node -r tsconfig-paths/register ./src/core/database/seeders/run_seed.ts"
   },
   "dependencies": {
     "@NguyenAn-25/shared-types": "workspace:*",
@@ -35,9 +35,11 @@
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
     "typeorm": "^1.1.0",
+    "typeorm-extension": "^3.9.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@faker-js/faker": "^10.5.0",
     "@nestjs/cli": "^11.0.0",
     "@nestjs/schematics": "^11.0.0",
     "@nestjs/testing": "^11.0.1",

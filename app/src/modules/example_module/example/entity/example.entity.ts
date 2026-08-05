@@ -20,9 +20,6 @@ export class UserEntity {
   @Column()
   password!: string;
 
-  @Column()
-  isAdmin!: boolean;
-
   @CreateDateColumn()
   createdAt!: Date;
 
